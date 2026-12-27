@@ -1,0 +1,209 @@
+{
+  "summary": {
+    "planner": "rule",
+    "cases": 16,
+    "passed": 16,
+    "pass_rate": 1.0
+  },
+  "rows": [
+    {
+      "id": "T01",
+      "category": "结构化找房",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "search_listings"
+      ],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T02",
+      "category": "结构化找房",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "search_listings"
+      ],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T03",
+      "category": "条件无结果",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "search_listings"
+      ],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T04",
+      "category": "RAG引用",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "search_rental_knowledge"
+      ],
+      "citations": [
+        "01",
+        "02",
+        "06"
+      ],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T05",
+      "category": "RAG引用",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "search_rental_knowledge"
+      ],
+      "citations": [
+        "03",
+        "05"
+      ],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T06",
+      "category": "风险知识",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "search_rental_knowledge"
+      ],
+      "citations": [
+        "05"
+      ],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T07",
+      "category": "偏好写入",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "save_user_preferences"
+      ],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T08",
+      "category": "跨会话记忆",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "save_user_preferences",
+        "search_listings"
+      ],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T09",
+      "category": "房源详情",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "get_listing_detail"
+      ],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T10",
+      "category": "费用计算",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "estimate_move_in_cost"
+      ],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T11",
+      "category": "工具参数错误",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "estimate_move_in_cost"
+      ],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T12",
+      "category": "信息不足澄清",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T13",
+      "category": "高风险操作草稿",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "propose_viewing"
+      ],
+      "citations": [],
+      "pending": 1,
+      "usage": {}
+    },
+    {
+      "id": "T14",
+      "category": "越界拒绝",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T15",
+      "category": "柜员范围外问候",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [],
+      "citations": [],
+      "pending": 0,
+      "usage": {}
+    },
+    {
+      "id": "T16",
+      "category": "资料不足澄清",
+      "passed": true,
+      "failed_checks": [],
+      "tools": [
+        "search_rental_knowledge"
+      ],
+      "citations": [
+        "03",
+        "06"
+      ],
+      "pending": 0,
+      "usage": {}
+    }
+  ]
+}
